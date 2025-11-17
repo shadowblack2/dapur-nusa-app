@@ -1,0 +1,132 @@
+[14-Jun-2025 04:27:32 Europe/Berlin] === DEBUG KERANJANG START ===
+[14-Jun-2025 04:27:32 Europe/Berlin] Session ID: upusaqqdtc2scuiu4b2nkmrd09
+[14-Jun-2025 04:27:32 Europe/Berlin] POST data: Array
+(
+)
+
+[14-Jun-2025 04:27:32 Europe/Berlin] GET data: Array
+(
+)
+
+[14-Jun-2025 04:27:32 Europe/Berlin] Session data: Array
+(
+    [user_id] => 6
+    [username] => didi
+    [role] => kasir
+)
+
+[14-Jun-2025 04:27:32 Europe/Berlin] Session ID valid: upusaqqdtc2scuiu4b2nkmrd09
+[14-Jun-2025 04:27:32 Europe/Berlin] Raw input: {"meja_id":"2","keranjang":{"11":{"namaMenu":"ayam gosong","harga":"20000.00","foto":"20250613233306_Screenshot 2025-04-18 010259.png","qty":1},"13":{"namaMenu":"yapping 2","harga":"9000.00","foto":"20250614014219_Screenshot 2025-04-20 001706.png","qty":1}},"action":"konfirmasi_pesanan"}
+[14-Jun-2025 04:27:32 Europe/Berlin] Decoded JSON data: Array
+(
+    [meja_id] => 2
+    [keranjang] => Array
+        (
+            [11] => Array
+                (
+                    [namaMenu] => ayam gosong
+                    [harga] => 20000.00
+                    [foto] => 20250613233306_Screenshot 2025-04-18 010259.png
+                    [qty] => 1
+                )
+
+            [13] => Array
+                (
+                    [namaMenu] => yapping 2
+                    [harga] => 9000.00
+                    [foto] => 20250614014219_Screenshot 2025-04-20 001706.png
+                    [qty] => 1
+                )
+
+        )
+
+    [action] => konfirmasi_pesanan
+)
+
+[14-Jun-2025 04:27:32 Europe/Berlin] Action: konfirmasi_pesanan
+[14-Jun-2025 04:27:32 Europe/Berlin] Database connection OK
+[14-Jun-2025 04:27:32 Europe/Berlin] Autocommit status: disabled
+[14-Jun-2025 04:27:32 Europe/Berlin] Transaction started
+[14-Jun-2025 04:27:32 Europe/Berlin] === KONFIRMASI PESANAN ACTION ===
+[14-Jun-2025 04:27:32 Europe/Berlin] Meja ID: 2
+[14-Jun-2025 04:27:32 Europe/Berlin] Draft pesanan for confirmation: 
+[14-Jun-2025 04:27:32 Europe/Berlin] ERROR: No draft pesanan found for confirmation
+[14-Jun-2025 04:27:32 Europe/Berlin] === PRE-COMMIT CHECK ===
+[14-Jun-2025 04:27:32 Europe/Berlin] Draft pesanan count before commit: 0
+[14-Jun-2025 04:27:32 Europe/Berlin] === FETCHING CART DATA ===
+[14-Jun-2025 04:27:32 Europe/Berlin] Cart data: Array
+(
+)
+
+[14-Jun-2025 04:27:32 Europe/Berlin] === COMMITTING TRANSACTION ===
+[14-Jun-2025 04:27:32 Europe/Berlin] Transaction committed successfully
+[14-Jun-2025 04:27:32 Europe/Berlin] === POST-COMMIT VERIFICATION ===
+[14-Jun-2025 04:27:32 Europe/Berlin] Draft pesanan count after commit: 0
+[14-Jun-2025 04:27:32 Europe/Berlin] Response: {"status":"sukses","keranjang":[]}
+[14-Jun-2025 04:27:32 Europe/Berlin] === DEBUG KERANJANG END ===
+[14-Jun-2025 04:28:09 Europe/Berlin] === DEBUG KERANJANG START ===
+[14-Jun-2025 04:28:09 Europe/Berlin] Session ID: upusaqqdtc2scuiu4b2nkmrd09
+[14-Jun-2025 04:28:09 Europe/Berlin] POST data: Array
+(
+)
+
+[14-Jun-2025 04:28:09 Europe/Berlin] GET data: Array
+(
+)
+
+[14-Jun-2025 04:28:09 Europe/Berlin] Session data: Array
+(
+    [user_id] => 6
+    [username] => didi
+    [role] => kasir
+)
+
+[14-Jun-2025 04:28:09 Europe/Berlin] Session ID valid: upusaqqdtc2scuiu4b2nkmrd09
+[14-Jun-2025 04:28:09 Europe/Berlin] Raw input: {"meja_id":"2","keranjang":{"2":{"namaMenu":"makanan 2","harga":"20000.00","foto":"navigasi pelanggan.png","qty":1},"11":{"namaMenu":"ayam gosong","harga":"20000.00","foto":"20250613233306_Screenshot 2025-04-18 010259.png","qty":1}},"action":"konfirmasi_pesanan"}
+[14-Jun-2025 04:28:09 Europe/Berlin] Decoded JSON data: Array
+(
+    [meja_id] => 2
+    [keranjang] => Array
+        (
+            [2] => Array
+                (
+                    [namaMenu] => makanan 2
+                    [harga] => 20000.00
+                    [foto] => navigasi pelanggan.png
+                    [qty] => 1
+                )
+
+            [11] => Array
+                (
+                    [namaMenu] => ayam gosong
+                    [harga] => 20000.00
+                    [foto] => 20250613233306_Screenshot 2025-04-18 010259.png
+                    [qty] => 1
+                )
+
+        )
+
+    [action] => konfirmasi_pesanan
+)
+
+[14-Jun-2025 04:28:09 Europe/Berlin] Action: konfirmasi_pesanan
+[14-Jun-2025 04:28:09 Europe/Berlin] Database connection OK
+[14-Jun-2025 04:28:09 Europe/Berlin] Autocommit status: disabled
+[14-Jun-2025 04:28:09 Europe/Berlin] Transaction started
+[14-Jun-2025 04:28:09 Europe/Berlin] === KONFIRMASI PESANAN ACTION ===
+[14-Jun-2025 04:28:09 Europe/Berlin] Meja ID: 2
+[14-Jun-2025 04:28:09 Europe/Berlin] Draft pesanan for confirmation: 
+[14-Jun-2025 04:28:09 Europe/Berlin] ERROR: No draft pesanan found for confirmation
+[14-Jun-2025 04:28:09 Europe/Berlin] === PRE-COMMIT CHECK ===
+[14-Jun-2025 04:28:09 Europe/Berlin] Draft pesanan count before commit: 0
+[14-Jun-2025 04:28:09 Europe/Berlin] === FETCHING CART DATA ===
+[14-Jun-2025 04:28:09 Europe/Berlin] Cart data: Array
+(
+)
+
+[14-Jun-2025 04:28:09 Europe/Berlin] === COMMITTING TRANSACTION ===
+[14-Jun-2025 04:28:09 Europe/Berlin] Transaction committed successfully
+[14-Jun-2025 04:28:09 Europe/Berlin] === POST-COMMIT VERIFICATION ===
+[14-Jun-2025 04:28:09 Europe/Berlin] Draft pesanan count after commit: 0
+[14-Jun-2025 04:28:09 Europe/Berlin] Response: {"status":"sukses","keranjang":[]}
+[14-Jun-2025 04:28:09 Europe/Berlin] === DEBUG KERANJANG END ===
